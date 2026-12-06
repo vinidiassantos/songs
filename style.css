@@ -26,7 +26,7 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  line-height: 1.0;
+  line-height: 1.2;
   font-size: 1rem;
 }
 
@@ -40,16 +40,17 @@ body {
 /* === Header e Footer padrão === */
 header {
   text-align: center;
-  padding: 8px 20px;
+  padding: 10px 16px;
   background-color: var(--bg-neutral);
   width: 100%;
 }
 
 footer {
   text-align: center;
-  padding: 20px;
+  padding: 16px;
   background-color: var(--bg-neutral);
   width: 100%;
+  margin-top: auto;
 }
 
 h1 {
@@ -75,6 +76,54 @@ h1 {
   background-color: var(--accent-blue-hover);
 }
 
+/* === Menu em pequenos blocos (Topo e Rodapé) === */
+.style-nav {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(82px, 108px));
+  justify-content: center;
+  gap: 8px;
+  max-width: 820px;
+  margin: 0 auto 10px auto;
+  padding: 4px;
+}
+
+footer .style-nav {
+  margin-bottom: 0;
+}
+
+.style-pill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 8px 6px;
+  background-color: var(--accent-blue);
+  color: #fff;
+  border: 2px solid var(--accent-blue);
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.15;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.style-pill:hover {
+  background-color: var(--accent-blue-hover);
+  border-color: var(--accent-blue-hover);
+  transform: translateY(-2px);
+}
+
+/* Destaca o bloco da página atual */
+.style-pill.active {
+  background-color: var(--bg-light);
+  color: var(--accent-blue);
+  border-color: var(--accent-blue);
+}
+
 /* === Conteúdo da música === */
 pre {
   white-space: pre-wrap;
@@ -82,25 +131,24 @@ pre {
   font-size: 0.95rem;
   text-align: left;
   margin: 0 auto;
-  line-height: 0.95; /* mais compacto */
+  line-height: 0.95;
 }
 
 /* === Classes para letra, tradução e cifra === */
 .original {
   font-weight: bold;
   display: inline;
-  margin: 0;
+  margin: 0 0 2px 0;
   line-height: 0.95;
-  margin-bottom: 2px; /* reduz espaço entre original e tradução */
 }
 
 .translation {
   display: inline;
   font-size: 0.9em;
   color: #090101;
-  margin-left: 6px;      /* adiciona espaço lateral */
+  margin-left: 6px;
+  margin-bottom: 6px;
   line-height: 0.95;
-  margin-bottom: 6px; /* reduz espaço entre pares */
 }
 
 .chord {
@@ -114,7 +162,7 @@ pre {
   margin-right: 4px;
 }
 
-/* === Menu principal === */
+/* === Menu principal (Home) === */
 .menu-container {
   display: flex;
   flex-wrap: wrap;
@@ -172,7 +220,7 @@ pre {
 
 .song-content {
   font-family: 'Segoe UI', Arial, sans-serif;
-  line-height: 0.95;
+  line-height: 1.1;
   font-size: 0.9em;
 }
 
@@ -203,30 +251,59 @@ pre {
 
 .internal-page pre {
   font-size: 1rem;
-  line-height: 0.95; /* mais compacto */
+  line-height: 0.95;
   color: var(--text-dark);
 }
 
+/* === Estilos exclusivos da home === */
+.home-page {
+  font-size: 1.05rem;
+}
+
+.home-page .menu-button {
+  font-size: 1.1em;
+  padding: 24px 32px;
+}
+
+.home-page header h1 {
+  font-size: 2.4em;
+}
+
 /* === Responsividade === */
+@media (max-width: 680px) {
+  .style-nav {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    padding: 4px 6px;
+  }
+
+  .style-pill {
+    padding: 7px 4px;
+    font-size: 0.72rem;
+    border-radius: 7px;
+  }
+}
+
 @media (max-width: 600px) {
   body {
-    font-size: 0.98rem;   /* menor fonte no mobile */
+    font-size: 0.98rem;
     padding: 0.5rem;
   }
 
   h1 {
-    font-size: 1.5rem;    /* título mais compacto */
+    font-size: 1.5rem;
   }
 
   pre {
-    font-size: 0.98rem;    /* letras menores */
-    line-height: 0.95;    /* ainda mais compacto no mobile */
+    font-size: 0.98rem;
+    line-height: 0.95;
   }
 
-  .menu-button {
+  .menu-button,
+  .home-page .menu-button {
     width: 100%;
-    font-size: 0.99em;     /* reduz fonte dos botões */
-    padding: 12px 16px;   /* padding menor */
+    font-size: 1em;
+    padding: 14px 16px;
   }
 
   .grid-container {
@@ -236,79 +313,12 @@ pre {
   }
 
   .song-button {
-    font-size: 0.99em;    /* reduz fonte dos blocos */
+    font-size: 0.99em;
     padding: 8px;
   }
 
   .song-content {
-    font-size: 0.99em;    /* reduz fonte interna */
-    line-height: 0.95;
-  }
-}
-
-/* === Estilos exclusivos da home === */
-.home-page {
-  font-size: 1.05rem; /* aumenta fonte geral */
-}
-
-.home-page .menu-button {
-  font-size: 1.1em;   /* aumenta fonte dos botões */
-  padding: 24px 32px; /* blocos maiores */
-}
-
-.home-page header h1 {
-  font-size: 2.4em;   /* título maior na home */
-}
-
-/* ===== MENU MINIMALISTA DE ESTILOS (TOPO E RODAPÉ) ===== */
-.style-nav {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 12px;
-  overflow-x: auto;
-  white-space: nowrap;
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: none; /* Esconde barra de rolagem no Firefox */
-}
-
-.style-nav::-webkit-scrollbar {
-  display: none; /* Esconde barra de rolagem no Chrome/Safari */
-}
-
-.style-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  padding: 6px 12px;
-  background-color: #ffffff;
-  color: #14247B;
-  border: 1px solid #d0d7de;
-  border-radius: 20px;
-  text-decoration: none;
-  font-size: 0.85rem;
-  font-weight: 600;
-  transition: all 0.2s ease;
-  flex-shrink: 0;
-}
-
-.style-pill:hover {
-  background-color: #eef2ff;
-  border-color: #14247B;
-}
-
-/* Destaca a página atual */
-.style-pill.active {
-  background-color: #14247B;
-  color: #ffffff;
-  border-color: #14247B;
-}
-
-/* Ajuste para mobile: alinha à esquerda para permitir o deslize completo */
-@media (max-width: 650px) {
-  .style-nav {
-    justify-content: flex-start;
-    padding: 8px 14px;
+    font-size: 0.99em;
+    line-height: 1.1;
   }
 }
