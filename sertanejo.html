@@ -571,16 +571,6 @@
       <div class="details">Bm - Muito prazer em revê-la Você está bonita Muito elegante, mais jovem Tão cheia de vida Eu ainda falo de flores E declamo seu nome Mesmo meus dedos me traem E disco seu telefone</div>
     </div>
 
-    <!-- <div class="song-button">
-      <div class="title"><strong><u>As Paredes Azuis – João Mineiro & Marciano (G)</u></strong></div>
-      <div class="details">G Já se vai mais de uma semana sem você / E eu aqui lutando pra esquecer</div>
-    </div> -->
-
-    <!-- <div class="song-button">
-      <div class="title"><strong><u>De Igual Pra Igual – Matogrosso & Mathias (G)</u></strong></div>
-      <div class="details">G Você mentiu, quando jurava para mim fidelidade / Fui apenas um escravo da maldade</div>
-    </div> -->
-
     <div class="song-button">
       <div class="title"><strong><u>Sonhei Com Você – Milionário & José Rico (A)</u></strong></div>
       <div class="details">A - Depois de muito tempo acordado / Já cansado de tanto sofrer / Esta noite eu dormi um pouquinho / Sonhei com você</div>
@@ -590,11 +580,6 @@
       <div class="title"><strong><u>Convite de Casamento – Gian & Giovani (C)</u></strong></div>
       <div class="details">C A gente morou e cresceu na mesma rua Como se fosse o Sol e a Lua Dividindo o mesmo céu Eu a vi desabrochar ser desejada</div>
     </div>
-
-    <!-- <div class="song-button">
-      <div class="title"><strong><u>Quem Será Seu Outro Amor – Chico Rey & Paraná (G)</u></strong></div>
-      <div class="details">G Vi os seus olhos brilhando de tanto amor / Então resolvi me entregar completamente</div>
-    </div> -->
 
     <div class="song-button">
       <div class="title"><strong><u>Adoro Amar Você – Daniel (D)</u></strong></div>
@@ -625,11 +610,6 @@
       <div class="title"><strong><u>Que Era Eu – Daniel (C)</u></strong></div>
       <div class="details">C - Um dia você vai procurar por mim Arrependida, me pedindo pra voltar A gente só dá valor depois que perde um grande amor E amor igual ao meu é difícil de encontrar</div>
     </div>
-
-    <!-- <div class="song-button">
-      <div class="title"><strong><u>Vidro Fumê – Bruno & Marrone (G)</u></strong></div>
-      <div class="details">G Foi num telefonema anônimo / Uma voz disfarçada</div>
-    </div> -->
 
     <!-- ===== 15 SERTANEJO UNIVERSITÁRIO / POP (ANOS 2000/2010 ATÉ 2020) — REVISADOS ===== -->
 
@@ -757,9 +737,9 @@
 
   </main>
 
-  <!-- ===== DICIONÁRIO DE ACORDES DE VIOLA CAIPIRA (AFINAÇÃO CEBOLÃO EM RÉ: D-A-F#-D-A) ===== -->
+  <!-- ===== DICIONÁRIO DE ACORDES DE VIOLA CAIPIRA (AFINAÇÃO CEBOLÃO EM MI MAIOR: B-E-G#-B-E) ===== -->
   <section class="viola-chords-section">
-    <h2>Acordes de Viola Caipira por Escala (Cebolão em Ré)</h2>
+    <h2>Acordes de Viola Caipira por Escala (Cebolão em Mi - E)</h2>
     <div id="viola-chords-container"></div>
   </section>
 
@@ -822,112 +802,112 @@
   </style>
 
   <script>
-    // Afinação Cebolão em Ré (5 pares, do grave ao agudo): [5º par (A), 4º par (D), 3º par (F#), 2º par (A), 1º par (D)]
-    // -1 = par abafado (x), 0 = par solto (o), >0 = casa pressionada
+    // Afinação Cebolão em Mi Maior (5 pares, da esquerda para a direita): [5º par (B), 4º par (E), 3º par (G#), 2º par (B), 1º par (E)]
+    // -1 = par abafado (x), 0 = par solto (o), >0 = casa pressionada (conforme tabela Cebolão em Mi - E)
     const escalasViola = [
       // Escala de C
       [
-        { nome: "C", frets: [3, 2, 1, 3, 2] },
-        { nome: "C7", frets: [3, 2, 3, 3, 2] },
-        { nome: "Cm", frets: [3, 1, 1, 3, 1], barre: { fret: 1, from: 1, to: 4 } },
-        { nome: "Cm7", frets: [3, 1, 3, 3, 1], barre: { fret: 1, from: 1, to: 4 } },
-        { nome: "Cdim", frets: [3, 1, 0, 2, 1] },
-        { nome: "Caug", frets: [3, 2, 2, 3, 2] },
-        { nome: "C6", frets: [3, 2, 1, 0, 2] },
-        { nome: "Cmaj7", frets: [3, 2, 1, 2, 2] },
-        { nome: "C9", frets: [3, 0, 1, 3, 2] },
-        { nome: "Csus4", frets: [3, 3, 1, 3, 3] }
+        { nome: "C", frets: [-1, 3, 4, 5, 3], startFret: 3 },
+        { nome: "C7", frets: [-1, 0, 3, 1, 3] },
+        { nome: "Cm", frets: [-1, 3, 3, 5, 3], startFret: 3, barre: { fret: 3, from: 1, to: 4 } },
+        { nome: "Cm7", frets: [-1, 5, 3, 5, 3], startFret: 3 },
+        { nome: "Cdim", frets: [1, 2, 1, 4, -1] },
+        { nome: "C6", frets: [-1, 0, 1, 1, 3] },
+        { nome: "Cmaj7", frets: [-1, 0, 3, 1, 4] },
+        { nome: "Cm6", frets: [1, 3, 1, 4, -1] },
+        { nome: "Csus2", frets: [-1, 1, 3, 1, 1], barre: { fret: 1, from: 1, to: 4 } },
+        { nome: "C5", frets: [1, 3, 4, -1, -1] }
       ],
       // Escala de D
       [
-        { nome: "D", frets: [0, 0, 0, 0, 0] },
-        { nome: "D7", frets: [0, 0, 0, 3, 0] },
-        { nome: "Dm", frets: [0, 0, 3, 3, 3], startFret: 3, barre: { fret: 3, from: 2, to: 4 } },
-        { nome: "Dm7", frets: [0, 0, 3, 3, 0] },
-        { nome: "Ddim", frets: [-1, 0, 2, 3, 2] },
-        { nome: "Daug", frets: [0, 0, 1, 0, 0] },
-        { nome: "D6", frets: [0, 0, 0, 2, 0] },
-        { nome: "Dmaj7", frets: [0, 0, 0, 4, 0] },
-        { nome: "D9", frets: [0, 2, 0, 3, 0] },
-        { nome: "Dsus4", frets: [0, 0, 1, 0, 0] }
+        { nome: "D", frets: [-1, 2, 1, 4, 3] },
+        { nome: "D7", frets: [-1, 2, 1, 4, 1] },
+        { nome: "Dm", frets: [-1, 5, 5, 7, 5], startFret: 5, barre: { fret: 5, from: 1, to: 4 } },
+        { nome: "Dm7", frets: [3, 3, 3, 3, 3], startFret: 3, barre: { fret: 3, from: 0, to: 4 } },
+        { nome: "Ddim", frets: [3, 1, 0, 0, -1] },
+        { nome: "D6", frets: [4, 2, 1, 0, 3] },
+        { nome: "Dmaj7", frets: [4, 2, 1, 3, -1] },
+        { nome: "Dm6", frets: [4, 1, 2, 0, -1] },
+        { nome: "Dsus2", frets: [-1, 0, 1, 3, 0] },
+        { nome: "D5", frets: [3, 5, 6, -1, -1], startFret: 3 }
       ],
       // Escala de E
       [
-        { nome: "E", frets: [2, 2, 2, 2, 2], barre: { fret: 2, from: 0, to: 4 } },
-        { nome: "E7", frets: [2, 2, 2, 0, 2] },
-        { nome: "Em", frets: [2, 2, 1, 2, 2], barre: { fret: 2, from: 0, to: 4 } },
-        { nome: "Em7", frets: [2, 2, 1, 0, 2] },
-        { nome: "Edim", frets: [-1, 2, 1, 2, 1] },
-        { nome: "Eaug", frets: [2, 2, 3, 2, 2], barre: { fret: 2, from: 0, to: 4 } },
-        { nome: "E6", frets: [2, 2, 2, 4, 2], startFret: 2, barre: { fret: 2, from: 0, to: 4 } },
-        { nome: "Emaj7", frets: [2, 2, 2, 1, 2] },
-        { nome: "E9", frets: [2, 4, 2, 0, 2], startFret: 2 },
-        { nome: "Esus4", frets: [2, 2, 3, 2, 2], barre: { fret: 2, from: 0, to: 4 } }
+        { nome: "E", frets: [0, 0, 0, 0, 0] },
+        { nome: "E7", frets: [-1, 0, 1, 1, 2] },
+        { nome: "Em", frets: [-1, 0, 1, 3, 2] },
+        { nome: "Em7", frets: [-1, 0, 1, 1, 1], barre: { fret: 1, from: 2, to: 4 } },
+        { nome: "Edim", frets: [-1, 0, 1, 1, 2] },
+        { nome: "E6", frets: [-1, 0, 2, 1, 3] },
+        { nome: "Emaj7", frets: [-1, 0, 1, 2, 2] },
+        { nome: "Em6", frets: [-1, 0, 2, 1, 3] },
+        { nome: "Esus2", frets: [-1, 0, 2, 4, 1] },
+        { nome: "E5", frets: [5, 7, 8, -1, -1], startFret: 5 }
       ],
       // Escala de F
       [
-        { nome: "F", frets: [3, 3, 3, 3, 3], startFret: 3, barre: { fret: 3, from: 0, to: 4 } },
-        { nome: "F7", frets: [3, 3, 3, 1, 3] },
-        { nome: "Fm", frets: [3, 3, 2, 3, 3], startFret: 3, barre: { fret: 3, from: 0, to: 4 } },
-        { nome: "Fm7", frets: [3, 3, 2, 1, 3] },
-        { nome: "Fdim", frets: [-1, 3, 2, 3, 2] },
-        { nome: "Faug", frets: [3, 3, 4, 3, 3], startFret: 3, barre: { fret: 3, from: 0, to: 4 } },
-        { nome: "F6", frets: [3, 3, 3, 5, 3], startFret: 3, barre: { fret: 3, from: 0, to: 4 } },
-        { nome: "Fmaj7", frets: [3, 3, 3, 2, 3], startFret: 2, barre: { fret: 3, from: 0, to: 4 } },
-        { nome: "F9", frets: [3, 5, 3, 1, 3], startFret: 2 },
-        { nome: "Fsus4", frets: [3, 3, 4, 3, 3], startFret: 3, barre: { fret: 3, from: 0, to: 4 } }
+        { nome: "F", frets: [1, 1, 1, 1, 1], barre: { fret: 1, from: 0, to: 4 } },
+        { nome: "F7", frets: [1, 1, 1, 4, 1], barre: { fret: 1, from: 0, to: 4 } },
+        { nome: "Fm", frets: [-1, 1, 0, 2, 2] },
+        { nome: "Fm7", frets: [-1, 1, 4, 4, 4], startFret: 1 },
+        { nome: "Fdim", frets: [-1, 1, 3, 3, 4] },
+        { nome: "F6", frets: [-1, 1, 1, 3, 1], barre: { fret: 1, from: 1, to: 4 } },
+        { nome: "Fmaj7", frets: [-1, 1, 2, 3, 0] },
+        { nome: "Fm6", frets: [-1, 1, 3, 2, 4] },
+        { nome: "Fsus2", frets: [-1, 3, 4, 6, 3], startFret: 3 },
+        { nome: "F5", frets: [1, 3, 4, -1, -1] }
       ],
       // Escala de G
       [
-        { nome: "G", frets: [0, 0, 1, 2, 0] },
-        { nome: "G7", frets: [0, 3, 1, 2, 0] },
-        { nome: "Gm", frets: [0, 0, 1, 1, 0] },
-        { nome: "Gm7", frets: [0, 3, 1, 1, 0] },
-        { nome: "Gdim", frets: [-1, 5, 4, 5, 4], startFret: 4 },
-        { nome: "Gaug", frets: [0, 1, 1, 2, 1] },
-        { nome: "G6", frets: [0, 2, 1, 2, 0] },
-        { nome: "Gmaj7", frets: [0, 4, 1, 2, 0] },
-        { nome: "G9", frets: [0, 3, 1, 0, 0] },
-        { nome: "Gsus4", frets: [0, 0, 1, 3, 0] }
+        { nome: "G", frets: [3, 3, 3, 3, 3], startFret: 3, barre: { fret: 3, from: 0, to: 4 } },
+        { nome: "G7", frets: [-1, 2, 3, 4, 1] },
+        { nome: "Gm", frets: [-1, 2, 1, 3, 3] },
+        { nome: "Gm7", frets: [-1, 5, 4, 6, 3], startFret: 3 },
+        { nome: "Gdim", frets: [-1, 3, 1, 2, 0] },
+        { nome: "G6", frets: [-1, 1, 2, 3, 0] },
+        { nome: "Gmaj7", frets: [-1, 2, 3, 4, 1] },
+        { nome: "Gm6", frets: [-1, 2, 1, 3, 0] },
+        { nome: "Gsus2", frets: [-1, 3, 1, 4, 4] },
+        { nome: "G5", frets: [8, 10, 11, -1, -1], startFret: 8 }
       ],
       // Escala de A
       [
-        { nome: "A", frets: [0, 2, 3, 0, 2] },
-        { nome: "A7", frets: [0, 2, 1, 0, 2] },
-        { nome: "Am", frets: [0, 2, 2, 0, 2] },
-        { nome: "Am7", frets: [0, 2, 0, 0, 2] },
-        { nome: "Adim", frets: [0, 1, 2, 0, 1] },
-        { nome: "Aaug", frets: [0, 3, 3, 0, 3] },
-        { nome: "A6", frets: [0, 4, 3, 0, 4] },
-        { nome: "Amaj7", frets: [0, 2, 3, 0, 1] },
-        { nome: "A9", frets: [0, 2, 1, 2, 2] },
-        { nome: "Asus4", frets: [0, 2, 4, 0, 2] }
+        { nome: "A", frets: [2, 0, 1, 3, 0] },
+        { nome: "A7", frets: [5, 5, 5, 8, 5], startFret: 5, barre: { fret: 5, from: 0, to: 4 } },
+        { nome: "Am", frets: [-1, 2, 1, 3, 3] },
+        { nome: "Am7", frets: [-1, 2, 1, 4, 0] },
+        { nome: "Adim", frets: [-1, 5, 7, 7, 8], startFret: 5 },
+        { nome: "A6", frets: [-1, 1, 2, 4, 0] },
+        { nome: "Amaj7", frets: [-1, 2, 3, 4, 1] },
+        { nome: "Am6", frets: [-1, 2, 1, 4, 0] },
+        { nome: "Asus2", frets: [-1, 4, 3, 5, 0], startFret: 3 },
+        { nome: "A5", frets: [10, 12, 13, -1, -1], startFret: 10 }
       ],
-      // Escala de Bb
+      // Escala de Bb / A#
       [
-        { nome: "Bb", frets: [1, 3, 4, 1, 3], barre: { fret: 1, from: 0, to: 4 } },
-        { nome: "Bb7", frets: [1, 3, 2, 1, 3], barre: { fret: 1, from: 0, to: 4 } },
-        { nome: "Bbm", frets: [1, 3, 3, 1, 3], barre: { fret: 1, from: 0, to: 4 } },
-        { nome: "Bbm7", frets: [1, 3, 1, 1, 3], barre: { fret: 1, from: 0, to: 4 } },
-        { nome: "Bbdim", frets: [1, 2, 3, 1, 2], barre: { fret: 1, from: 0, to: 4 } },
-        { nome: "Bbaug", frets: [1, 4, 4, 1, 4], barre: { fret: 1, from: 0, to: 4 } },
-        { nome: "Bb6", frets: [1, 0, 4, 1, 3] },
-        { nome: "Bbmaj7", frets: [1, 3, 4, 1, 2], barre: { fret: 1, from: 0, to: 4 } },
-        { nome: "Bb9", frets: [1, 3, 2, 3, 3], barre: { fret: 1, from: 0, to: 4 } },
-        { nome: "Bbsus4", frets: [1, 3, 5, 1, 3], startFret: 2 }
+        { nome: "Bb", frets: [6, 6, 6, 6, 6], startFret: 6, barre: { fret: 6, from: 0, to: 4 } },
+        { nome: "Bb7", frets: [-1, 2, 3, 4, 1] },
+        { nome: "Bbm", frets: [-1, 6, 5, 7, 7], startFret: 5 },
+        { nome: "Bbm7", frets: [-1, 4, 3, 5, 2], startFret: 2 },
+        { nome: "Bbdim", frets: [-1, 2, 4, 4, 5], startFret: 2 },
+        { nome: "Bb6", frets: [0, 1, 0, 4, 2] },
+        { nome: "Bbmaj7", frets: [-1, 1, 1, 3, 1], barre: { fret: 1, from: 1, to: 4 } },
+        { nome: "Bbm6", frets: [-1, 1, 0, 3, 2] },
+        { nome: "Bbsus2", frets: [-1, 1, 2, 1, 1], barre: { fret: 1, from: 1, to: 4 } },
+        { nome: "Bb5", frets: [11, 13, 14, -1, -1], startFret: 11 }
       ],
       // Escala de B
       [
-        { nome: "B", frets: [2, 4, 5, 2, 4], startFret: 2, barre: { fret: 2, from: 0, to: 4 } },
-        { nome: "B7", frets: [2, 1, 3, 2, 1], barre: { fret: 1, from: 1, to: 4 } },
-        { nome: "Bm", frets: [2, 4, 4, 2, 4], startFret: 2, barre: { fret: 2, from: 0, to: 4 } },
-        { nome: "Bm7", frets: [2, 4, 2, 2, 4], startFret: 2, barre: { fret: 2, from: 0, to: 4 } },
-        { nome: "Bdim", frets: [2, 3, 4, 2, 3], startFret: 2, barre: { fret: 2, from: 0, to: 4 } },
-        { nome: "Baug", frets: [2, 1, 1, 2, 1], barre: { fret: 1, from: 1, to: 4 } },
-        { nome: "B6", frets: [2, 1, 5, 2, 4], startFret: 2 },
-        { nome: "Bmaj7", frets: [2, 4, 5, 2, 3], startFret: 2, barre: { fret: 2, from: 0, to: 4 } },
-        { nome: "B9", frets: [2, 1, 3, 4, 1], barre: { fret: 1, from: 1, to: 4 } },
-        { nome: "Bsus4", frets: [2, 2, 5, 2, 4], startFret: 2, barre: { fret: 2, from: 0, to: 4 } }
+        { nome: "B", frets: [0, 1, 2, 3, 1] },
+        { nome: "B7", frets: [0, 1, 2, 3, 4] },
+        { nome: "Bm", frets: [0, 1, 2, 3, 1] },
+        { nome: "Bm7", frets: [-1, 2, 1, 4, 3] },
+        { nome: "Bdim", frets: [-1, 1, 0, 4, 2] },
+        { nome: "B6", frets: [0, 1, 0, 4, 2] },
+        { nome: "Bmaj7", frets: [-1, 1, 1, 3, 1], barre: { fret: 1, from: 1, to: 4 } },
+        { nome: "Bm6", frets: [-1, 1, 0, 3, 2] },
+        { nome: "Bsus2", frets: [-1, 1, 2, 1, 1], barre: { fret: 1, from: 1, to: 4 } },
+        { nome: "B5", frets: [0, 2, 3, -1, -1] }
       ]
     ];
 
