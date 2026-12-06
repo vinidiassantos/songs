@@ -259,3 +259,56 @@ pre {
 .home-page header h1 {
   font-size: 2.4em;   /* título maior na home */
 }
+
+/* ===== MENU MINIMALISTA DE ESTILOS (TOPO E RODAPÉ) ===== */
+.style-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  overflow-x: auto;
+  white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none; /* Esconde barra de rolagem no Firefox */
+}
+
+.style-nav::-webkit-scrollbar {
+  display: none; /* Esconde barra de rolagem no Chrome/Safari */
+}
+
+.style-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  background-color: #ffffff;
+  color: #14247B;
+  border: 1px solid #d0d7de;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.style-pill:hover {
+  background-color: #eef2ff;
+  border-color: #14247B;
+}
+
+/* Destaca a página atual */
+.style-pill.active {
+  background-color: #14247B;
+  color: #ffffff;
+  border-color: #14247B;
+}
+
+/* Ajuste para mobile: alinha à esquerda para permitir o deslize completo */
+@media (max-width: 650px) {
+  .style-nav {
+    justify-content: flex-start;
+    padding: 8px 14px;
+  }
+}
